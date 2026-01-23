@@ -7,7 +7,7 @@ I love working on:
 - Backend systems that scale smoothly and handle terrible clients without complaining
 - Frontend that looks clean even though the CSS is secretly a war zone
 - Anything that lets me peek under the hood. The lower the level, the better.  
-  (Yes, I have stared into assembly code and somehow survived.)
+  (Yes, I have stared into assembly code and obviously didn't survive.)
 
 Right now I'm:
 - Trying to make code actually match the perfect version I imagined at 2 a.m.
