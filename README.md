@@ -1,6 +1,6 @@
 
 <h1 align="center">Kshitij Narayan Kulkarni</h1>
-<p align="center">Software Engineer · Systems, Data & AI</p>
+<p align="center">Software Engineer</p>
 
 <p align="center">
   <a href="https://www.kshitijnk.online/">Website</a> ·
