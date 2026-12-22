@@ -9,14 +9,13 @@
 </p>
 
 ## About
+I'm a software engineer interested in backend systems, data engineering and applied AI.
 
-I'm a software engineer interested in backend systems, data infrastructure and applied AI.
+I've worked on backend services, full-stack applications, retrieval systems, document processing pipelines and cloud infrastructure. I enjoy building software, debugging problems and understanding how different parts of a system fit together.
 
-I enjoy understanding how things work beneath the abstractions, whether it's a database executing a query, an operating system managing resources, or a distributed service handling failures.
+I'm particularly interested in distributed systems, databases, operating systems and networking, and want to develop a deeper understanding of these areas through hands-on projects.
 
-My experience spans backend development, full-stack applications, data processing pipelines and cloud infrastructure. Outside of that, I spend time exploring computer science, mathematics and financial markets.
-
-Still learning, occasionally overthinking, and mostly debugging.
+I'm also exploring mathematics, statistics and financial markets, with an interest in quantitative finance and its intersection with computer science.
 
 ## Areas of Interest
 
